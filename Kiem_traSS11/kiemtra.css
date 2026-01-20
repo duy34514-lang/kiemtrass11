@@ -1,0 +1,88 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header {
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    padding: 10px;
+}
+.navbar {
+    display: flex;
+    gap: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-top: 30px;
+}
+.content_1 {
+    width: 500px;
+    height: 369px;
+}
+.content_1 h2 {
+    font-size: 37px;
+}
+.content_1 p {
+    font-size: 15px;
+}
+.content_img {
+    width: 500px;
+    height: 369px;
+}
+.title {
+    font-size: 26px;
+    color: brown;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.menu_content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px;
+}
+.img_1 {
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 30px;
+}
+.img_1 img {
+    width: 298px;
+    height: 180px;
+}
+footer {
+    margin-top: 50px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+footer p {
+    font-size: 15px;
+}
